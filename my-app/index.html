@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>NEXA Search Console</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="nexa-theme">
+  <!-- Loading Animation -->
+  <div id="loading-bar"></div>
+
+  <!-- NEXA Welcome Greeting -->
+  <div class="nexa-greeting">🧠 SYSTEM ONLINE — READY FOR INTELLIGENT SEARCH...</div>
+
+  <!-- Header -->
+  <header>
+    <nav>
+      <a href="#">Gmail</a>
+      <a href="#">Images</a>
+      <span class="menu-icon">&#9776;</span>
+      <button class="theme-toggle" onclick="toggleTheme()">🧠</button>
+    </nav>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <h1 class="logo-glow">N E X A</h1>
+
+    <div class="search-box glass">
+      <div class="search-input-wrapper">
+        <input type="text" id="search-input" placeholder="Speak or type your command..." />
+        <button class="mic-btn" onclick="startVoice()">🎙️</button>
+      </div>
+      <div class="buttons">
+        <button onclick="search()">Access Search</button>
+        <button onclick="feelingLucky()">Initiate Random Protocol</button>
+      </div>
+    </div>
+
+    <div class="languages">
+      Interface in:
+      <a href="#">हिन्दी</a>
+      <a href="#">বাংলা</a>
+      <a href="#">தமிழ்</a>
+      <a href="#">മലയാളം</a>
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <p>Sector: India | AI Online</p>
+    <div class="footer-links">
+      <a href="#">Protocol</a>
+      <a href="#">Logs</a>
+      <a href="#">Security</a>
+      <a href="#">Directives</a>
+    </div>
+  </footer>
+
+  <!-- Button Click Sound -->
+  <audio id="click-sound" src="https://www.soundjay.com/buttons/sounds/button-09.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
